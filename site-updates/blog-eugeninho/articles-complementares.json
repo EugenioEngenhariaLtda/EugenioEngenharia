@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "licenciamento-ambiental",
+    "category": "Licenciamento ambiental",
+    "title": "Minha empresa precisa de licença ambiental?",
+    "seo_title": "Licenciamento ambiental: por onde começar? | Eugênio Engenharia",
+    "description": "Eugeninho explica como avaliar a atividade, organizar os documentos e acompanhar o licenciamento ambiental da sua empresa.",
+    "intro": "A resposta começa pela atividade e pelo local onde ela funciona. O licenciamento ambiental é o procedimento usado pelo órgão competente para avaliar atividades sujeitas ao controle ambiental e definir as condições aplicáveis ao empreendimento.",
+    "explanation": "Antes de abrir um processo, vamos entender o que a sua empresa faz e conferir o enquadramento do endereço. Esse levantamento orienta o caminho da regularização.",
+    "cover_file": "licenciamento-ambiental-capa.png",
+    "cover_alt": "Eugeninho analisa uma oficina e o desenho do imóvel para orientar o licenciamento ambiental.",
+    "rows": [
+      ["Conte o que a empresa faz", "Descreva os serviços, os processos, os equipamentos e os produtos utilizados. Informe também os resíduos, os efluentes e outras características da operação. O nome comercial, sozinho, não descreve toda a atividade."],
+      ["Confira o local e o enquadramento", "Reúna o endereço, as áreas utilizadas e a documentação existente. A análise deve considerar a atividade, o porte, a localização e as regras do órgão responsável. Em BH, a Consulta de Viabilidade informa exigências para as atividades no endereço."],
+      ["Organize a documentação", "A modalidade indicada orienta os estudos, os projetos e os documentos necessários. O levantamento precisa representar a situação real da empresa, inclusive instalações e atividades já existentes."],
+      ["Acompanhe a análise", "Após o protocolo, acompanhe as comunicações e os pedidos de complementação. Entregar o pedido inicia o procedimento; a emissão depende da análise e do atendimento às exigências aplicáveis."],
+      ["Mantenha as condições acompanhadas", "Se a licença for emitida, organize sua validade, as condicionantes e os registros de atendimento. Ampliações ou mudanças na operação precisam ser avaliadas para verificar a atualização dos documentos."]
+    ],
+    "faq": [
+      ["Toda empresa precisa da mesma licença?", "Não. O enquadramento depende da atividade e das características do empreendimento. Na PBH existem procedimentos e exigências diferentes, que devem ser conferidos para cada caso."],
+      ["Alvará de funcionamento e licença ambiental são a mesma coisa?", "São documentos com finalidades diferentes. A Consulta de Viabilidade ajuda a identificar as exigências para o funcionamento, inclusive as ambientais, conforme o caso."],
+      ["O que posso enviar para começar?", "Envie uma descrição da atividade, o endereço, o CNPJ se já houver e os documentos existentes. A avaliação inicial indicará as informações que ainda precisam ser levantadas."]
+    ],
+    "cta": "Converse com a Eugênio Engenharia para avaliar o enquadramento e os próximos passos da regularização do seu empreendimento.",
+    "wa": "Olá! Li o Eugeninho explica sobre licenciamento ambiental e gostaria de avaliar a situação da minha empresa.",
+    "related": ["pgrs-o-que-e-quem-precisa", "cadastro-tecnico-federal-ibama", "manter-empresa-ambientalmente-regular"],
+    "sources": [
+      ["PBH — licenciamento ambiental e procedimentos", "https://prefeitura.pbh.gov.br/meio-ambiente/licenciamento-ambiental"],
+      ["PBH — Consulta de Viabilidade e exigências para funcionamento", "https://prefeitura.pbh.gov.br/empreendedor/abrir-minha-empresa/consulta-de-viabilidade"]
+    ]
+  },
+  {
+    "slug": "pgrs-o-que-e-quem-precisa",
+    "category": "Gestão de resíduos",
+    "title": "PGRS: o que é e como organizar os resíduos da empresa?",
+    "seo_title": "PGRS: o que é, quem precisa e como começar | Eugênio Engenharia",
+    "description": "Entenda quando avaliar o PGRS e como transformar o plano em uma rotina de separação, coleta e destinação de resíduos.",
+    "intro": "O Plano de Gerenciamento de Resíduos Sólidos, ou PGRS, organiza o manejo dos resíduos do empreendimento: de onde vêm, como são separados, quem responde por cada etapa e qual é a destinação. Ele precisa acompanhar a operação da empresa.",
+    "explanation": "Vamos começar olhando para os resíduos que a sua empresa realmente gera. Com esse diagnóstico, o plano pode orientar as pessoas e as atividades do dia a dia.",
+    "cover_file": "pgrs-capa.png",
+    "cover_alt": "Eugeninho orienta a organização de recipientes e materiais separados em uma oficina.",
+    "rows": [
+      ["Verifique se o plano se aplica", "A Lei nº 12.305/2010 relaciona os geradores sujeitos ao PGRS. Entre os estabelecimentos comerciais e de serviços, estão os que geram resíduos perigosos ou resíduos não equiparados aos domiciliares pelo município, conforme natureza, composição ou volume."],
+      ["Faça o diagnóstico", "Relacione os resíduos gerados em cada ambiente, suas quantidades e características. Confira como são separados, acondicionados e armazenados. Esse levantamento mostra o que precisa ser organizado."],
+      ["Defina a rotina e os responsáveis", "O plano deve indicar procedimentos, responsabilidades e medidas para prevenir ou corrigir problemas. Quando o PGRS for aplicável, sua elaboração e implementação exigem responsável técnico habilitado, conforme a legislação."],
+      ["Acompanhe a coleta e a destinação", "Confira quem realiza cada etapa e reúna os comprovantes necessários. A contratação de coleta ou destinação não afasta a responsabilidade do gerador pelos danos decorrentes do gerenciamento inadequado dos resíduos."],
+      ["Oriente a equipe e revise o plano", "Transforme as orientações em uma rotina compreensível para a equipe. Acompanhe os registros e a periodicidade de revisão. Mudanças nos processos ou nos resíduos precisam entrar nessa avaliação."]
+    ],
+    "faq": [
+      ["Basta ter um documento guardado?", "O plano precisa ser implementado e acompanhado. Separação, armazenamento, coleta, destinação e registros devem corresponder ao que foi definido para o empreendimento."],
+      ["Qual é o benefício para a empresa?", "Um plano aplicado ajuda a definir responsabilidades, orientar a equipe e organizar os registros. A possibilidade de reduzir desperdícios depende do diagnóstico e das medidas efetivamente adotadas."],
+      ["PGRS e PGRSS são iguais?", "O PGRSS trata dos resíduos de serviços de saúde e tem regras próprias. O enquadramento deve considerar a atividade e os resíduos gerados. Veja também nosso guia específico sobre PGRSS."]
+    ],
+    "cta": "Envie uma descrição da atividade e dos resíduos gerados para conversar sobre o PGRS e a organização da rotina da sua empresa.",
+    "wa": "Olá! Li o Eugeninho explica sobre PGRS e gostaria de avaliar o gerenciamento de resíduos da minha empresa.",
+    "related": ["pgrss-quem-precisa", "licenciamento-ambiental", "manter-empresa-ambientalmente-regular"],
+    "sources": [
+      ["Política Nacional de Resíduos Sólidos — Lei nº 12.305/2010, arts. 20 a 27", "https://www2.camara.leg.br/legin/fed/lei/2010/lei-12305-2-agosto-2010-607598-normaatualizada-pl.html"],
+      ["MMA — orientações para o PGRS no SINIR", "https://www.gov.br/pt-br/servicos/gerar-no-sinir-sistema-nacional-de-informacoes-sobre-a-gestao-dos-residuos-solidos-o-plano-de-gerenciamento-de-residuos-solidos"]
+    ]
+  },
+  {
+    "slug": "cadastro-tecnico-federal-ibama",
+    "category": "CTF e Ibama",
+    "title": "Minha empresa precisa se cadastrar no CTF do Ibama?",
+    "seo_title": "CTF do Ibama: quando a empresa precisa se cadastrar | Eugênio Engenharia",
+    "description": "Eugeninho explica por onde começar a análise do CTF/APP, como conferir as atividades e o que acompanhar depois da inscrição.",
+    "intro": "O Cadastro Técnico Federal de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais, ou CTF/APP, identifica atividades sujeitas ao controle ambiental do Ibama. A obrigação deve ser verificada conforme o enquadramento e as condições previstas nas regras do cadastro.",
+    "explanation": "O primeiro passo é conferir a atividade que a empresa exerce. As Fichas Técnicas de Enquadramento do Ibama ajudam a verificar se ela está abrangida pelo cadastro.",
+    "cover_file": "ctf-ibama-capa.png",
+    "cover_alt": "Eugeninho confere um formulário de cadastro ambiental, documentos e calendário de acompanhamento.",
+    "rows": [
+      ["Identifique a atividade real", "Reúna os dados da empresa, os documentos ambientais e a descrição da operação. O enquadramento deve representar as atividades efetivamente exercidas e observar as condições de obrigatoriedade previstas pelo Ibama."],
+      ["Consulte as fichas do Ibama", "As Fichas Técnicas de Enquadramento, ou FTEs, explicam o que cada atividade compreende, suas exclusões e condições. O CNAE é uma informação de apoio; a análise precisa considerar também o conteúdo da ficha."],
+      ["Organize a inscrição", "Quando houver obrigação de inscrição, confira os dados cadastrais, os responsáveis e as atividades declaradas. Informações e datas precisam corresponder à situação da empresa."],
+      ["Confira as obrigações aplicáveis", "Depois da inscrição, verifique o que deve ser acompanhado, como atualizações cadastrais, TCFA e RAPP, quando exigíveis. Cada obrigação precisa ser avaliada conforme suas regras e o enquadramento do empreendimento."],
+      ["Acompanhe os registros e as mudanças", "O Certificado de Regularidade atesta a conformidade dos dados com as obrigações do cadastro. Acompanhe sua situação e os impedimentos de emissão. Mudanças na atividade, no endereço ou nos responsáveis precisam ser refletidas nos registros."]
+    ],
+    "faq": [
+      ["Toda empresa precisa se inscrever?", "Não. É necessário conferir o enquadramento e as condições de obrigatoriedade. O próprio Ibama orienta a consulta às FTEs antes da inscrição."],
+      ["O Certificado de Regularidade comprova toda a regularização ambiental?", "O certificado se refere às obrigações dos cadastros técnicos federais. O licenciamento e as demais exigências da operação precisam ser avaliados nos respectivos procedimentos."],
+      ["Cadastrei a empresa há anos. Preciso conferir?", "Vale comparar os dados e as atividades declaradas com a operação atual e consultar eventuais pendências. Uma inscrição antiga não confirma, por si só, que todas as obrigações continuam atendidas."]
+    ],
+    "cta": "Envie uma descrição das atividades e os documentos disponíveis para conversar sobre o enquadramento e o acompanhamento do CTF/APP.",
+    "wa": "Olá! Li o Eugeninho explica sobre CTF do Ibama e gostaria de avaliar o enquadramento da minha empresa.",
+    "related": ["licenciamento-ambiental", "pgrs-o-que-e-quem-precisa", "manter-empresa-ambientalmente-regular"],
+    "sources": [
+      ["Ibama — CTF/APP e condições de inscrição", "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ctf-app/ctf-app"],
+      ["Ibama — passo a passo de enquadramento e FTEs", "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/ctf-app/ftes/enquadramento-passo-a-passo"],
+      ["Ibama — Certificado de Regularidade", "https://www.gov.br/ibama/pt-br/servicos/cadastros/ctf/certificado-de-regularidade/certificado-de-regularidade"],
+      ["Ibama — TCFA", "https://www.gov.br/ibama/pt-br/servicos/taxas/tcfa"],
+      ["Ibama — RAPP", "https://www.gov.br/ibama/pt-br/servicos/relatorios/atividades-poluidoras/rapp"]
+    ]
+  }
+]

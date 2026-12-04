@@ -1,0 +1,23 @@
+/* BEGIN EUGENINHO BLOG UNIFICADO */
+.eug-cover{margin:0;height:160px;padding:0;overflow:hidden}
+.eug-cover svg,.eug-scene svg{overflow:hidden}
+.eug-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.eug-card{display:block;color:inherit;text-decoration:none}
+.eug-card-copy{padding:20px}
+.eug-card-series{font-size:14px;font-weight:800;letter-spacing:.04em;color:#565e62;margin:0}
+.eug-card-title{font-size:20px;font-weight:850;line-height:1.3;margin:10px 0 12px}
+.eug-card-description{font-size:16px;line-height:1.65;color:#565e62;margin:0}
+.eug-card-meta{font-size:14px;color:#62686c;margin:16px 0 0}
+.eug-compact{max-width:1040px}
+.eug-single-hero{margin:28px 0 20px;overflow:hidden;border-radius:16px;background:#f5f5f3}
+.eug-single-hero img{display:block;width:100%;height:auto}
+.eug-says{border-left:5px solid #ffdc00;background:#f5f6f6;border-radius:0 12px 12px 0;padding:22px 24px;margin:24px 0 34px}
+.eug-says strong{display:block;font-size:16px;margin-bottom:8px}
+.eug-says p{font-size:19px;line-height:1.65;margin:0}
+.eug-text-step{padding:24px 0;border-top:1px solid #d9dde0}
+.eug-text-step h2{font-size:25px;font-weight:800;line-height:1.25;margin:0 0 12px}
+.eug-text-step h2 span{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:#ffdc00;border-radius:50%;margin-right:12px;font-size:20px}
+.eug-text-step p{font-size:18px;line-height:1.75;margin:0}
+.eug-reading{font-size:16px;color:#565e62;line-height:1.6;margin-top:20px}
+@media(max-width:720px){.eug-card-copy{padding:18px}.eug-card-title{font-size:21px}.eug-says{padding:20px}.eug-text-step h2{font-size:23px}.eug-single-hero{margin-top:22px}}
+/* END EUGENINHO BLOG UNIFICADO */

@@ -1,3 +1,5 @@
+> Revisão de 04/12/2026: para padronizar o blog e corrigir a capa de mesas e cadeiras, consulte [README-UNIFICADO.md](README-UNIFICADO.md). Os comandos abaixo registram a primeira publicação.
+
 # Blog: Eugeninho explica
 
 Sete artigos aprovados para preparação de publicação: engenho de publicidade,
